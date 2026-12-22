@@ -1,0 +1,9 @@
+city,hours_matched,stations,ground_mean,cams_mean,bias_cams_minus_ground,mae,correlation
+Faisalabad,8777,30,103.2,89.9,-13.3,42.0,0.74
+Lahore,8784,61,98.7,74.9,-23.8,40.8,0.72
+Multan,8782,14,94.8,71.5,-23.4,42.7,0.68
+Peshawar,8784,18,80.8,42.3,-38.5,46.8,0.54
+Islamabad,8784,29,57.1,39.8,-17.3,26.9,0.58
+Rawalpindi,8784,29,57.1,39.8,-17.3,26.9,0.58
+Karachi,8784,27,45.6,28.5,-17.1,19.2,0.66
+Quetta,8771,14,34.4,24.0,-10.4,21.4,0.07
