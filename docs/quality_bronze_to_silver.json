@@ -1,0 +1,12 @@
+{
+  "raw_rows_selected_pollutants": 74621571,
+  "rows_by_issue": {
+    "ok": 74513200,
+    "implausible_value": 36741,
+    "negative_value": 71630
+  },
+  "clean_rows": 74513200,
+  "duplicates_removed": 5,
+  "silver_hourly_rows": 23191902,
+  "seconds": 613.6
+}
