@@ -1,0 +1,13 @@
+engine,query,seconds
+Spark on bronze CSV,Q1 monthly PM2.5 by country (full scan),110.58
+Spark on bronze CSV,"Q2 Pakistan daily PM2.5, Nov-Dec 2025 (filtered)",153.78
+Spark on bronze CSV,Q3 top 10 stations by severe-smog hours,213.62
+Spark on bronze CSV,Q4 rows per pollutant,112.3
+Spark on silver Parquet,Q1 monthly PM2.5 by country (full scan),0.3
+Spark on silver Parquet,"Q2 Pakistan daily PM2.5, Nov-Dec 2025 (filtered)",0.11
+Spark on silver Parquet,Q3 top 10 stations by severe-smog hours,0.35
+Spark on silver Parquet,Q4 rows per pollutant,0.43
+PostgreSQL,Q1 monthly PM2.5 by country (full scan),1.09
+PostgreSQL,"Q2 Pakistan daily PM2.5, Nov-Dec 2025 (filtered)",0.1
+PostgreSQL,Q3 top 10 stations by severe-smog hours,0.49
+PostgreSQL,Q4 rows per pollutant,0.57

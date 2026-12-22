@@ -1,0 +1,4 @@
+storage,gb
+Bronze: gzipped CSV,1.636
+Silver: Parquet,0.275
+PostgreSQL table + index,3.519
